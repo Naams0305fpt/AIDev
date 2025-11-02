@@ -1,0 +1,41 @@
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Database
+*.db
+*.sqlite
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+*.jar
+*.war
+*.ear
+
+# Node modules
+node_modules/
+
+# Compiled files
+*.class
+
+# Package files
+*.tar.gz
+*.zip
